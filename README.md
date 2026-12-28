@@ -1,4 +1,4 @@
-# Xgo Vehicle Log — v100.0
+# Xgo Vehicle Log — v1000.0
 
 A simple, private logbook for one demo vehicle: record trips, fuel and maintenance, and see the running totals at a glance.
 
@@ -95,3 +95,17 @@ Local draft only. Not published, not on GitHub, not on Gumroad. Awaiting Joel's 
 ## Contribute
 
 Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions are welcome via pull request and are licensed to Joel Garland / Xgo — see CONTRIBUTING.md for details.
+
+
+## New specifications (28 Dec 2026) — v1000.0
+
+Local upgrade to the Xgo new specifications; not published/pushed in this run. Separate and single-purpose.
+
+- **Version:** v1000.0, shown in the app and page title.
+- **Navigation:** left-hand scrolling icon rail; every rail button works (Top, the main sections, and Help/limits).
+- **Phone-first:** responsive layout checked for no horizontal overflow at 390px wide; everything stays in line.
+- **Honest demo limits:** Demo logbook for one vehicle — not a GPS tracker, not an official logbook/service record, and reminders are only as good as the dates/kms you enter.
+- **Local / privacy:** Trips/fuel/maintenance stay in this browser on this device (localStorage); no network calls.
+- **How to use:** open `index.html` in a browser, use the left icon rail to jump between sections, and read the Help/limits note at the top. Run `node test.js` for the test suite.
+- **Guide/promo:** step-by-step guide (`guide.png`) and promo video (`promo.mp4`) are referenced where they exist in the GitHub package; they are not added locally in this run.
+- **Licence / permission rules:** All Rights Reserved © Joel Garland / Xgo (see `LICENSE`). Ask first / open an issue before coding, pull request only, at least 1 approval, and moelzy merges.
