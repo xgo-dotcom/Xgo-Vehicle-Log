@@ -38,7 +38,7 @@ Open `index.html` in any modern browser. No install, no server, no internet need
 3. Optional: a Gumroad listing at the affordable end of the catalogue, once Joel approves the name and price.
 
 ## Status
-Local draft only. Not published, not on GitHub, not on Gumroad. Awaiting Joel's approval. Suggested GitHub repo name (private): `Xgo-Vehicle-Log`. Suggested Gumroad price if listed: US$19 (Joel to confirm).
+Local draft only. Not published, not on GitHub, not on Gumroad. Awaiting Joel's approval. Suggested GitHub repo name (private): `Xgo-Vehicle-Log`. Suggested Gumroad price if listed: A$20/month (Joel to confirm).
 
 ## Changelog
 
@@ -109,3 +109,12 @@ Local upgrade to the Xgo new specifications; not published/pushed in this run. S
 - **How to use:** open `index.html` in a browser, use the left icon rail to jump between sections, and read the Help/limits note at the top. Run `node test.js` for the test suite.
 - **Guide/promo:** step-by-step guide (`guide.png`) and promo video (`promo.mp4`) are referenced where they exist in the GitHub package; they are not added locally in this run.
 - **Licence / permission rules:** All Rights Reserved © Joel Garland / Xgo (see `LICENSE`). Ask first / open an issue before coding, pull request only, at least 1 approval, and moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
